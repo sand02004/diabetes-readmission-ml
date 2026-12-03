@@ -4,10 +4,7 @@ Traditional machine learning vs deep learning on the UCI Diabetes 130-US Hospita
 
 **Author:** Sandrine Umugwaneza, African Leadership University
 
-## Links
-- **Report:** [add link]
-- **Google Drive** (raw dataset zip, best models, logs): [add link]
-- **Video presentation:** [add link]
+
 
 ## Problem
 Can we predict whether a diabetic patient will be readmitted within 30 days, after 30 days, or not at all, using data from the hospital stay? The `<30` class is the clinically critical one and the rarest (11%).
